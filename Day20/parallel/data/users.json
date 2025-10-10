@@ -1,0 +1,6 @@
+
+[
+  { "username": "student", "password": "Password123", "expectedUrl": "logged-in-successfully", "tag": "@smoke" },
+  { "username": "wrongUser", "password": "Password123", "expectedError": "Your username is invalid!", "tag": "@regression" },
+  { "username": "student", "password": "WrongPass", "expectedError": "Your password is invalid!", "tag": "@regression" }
+]
